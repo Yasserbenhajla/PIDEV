@@ -1,0 +1,18 @@
+{% extends 'backend/baseend.html.twig' %}
+
+{% block title %}Modifier type de rendez-vous{% endblock %}
+
+{% block body %}
+    <h1 class="h4 mb-4">Modifier type #{{ type.id }}</h1>
+
+    <div class="card">
+        <div class="card-body">
+            {{ form_start(form) }}
+                {{ form_errors(form) }}
+                {{ form_row(form.nomType) }}
+                {{ form_row(form.description) }}
+                <button class="btn btn-primary" type="submit">Mettre a jour</button>
+            {{ form_end(form) }}
+        </div>
+    </div>
+{% endblock %}

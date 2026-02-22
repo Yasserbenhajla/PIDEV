@@ -1,0 +1,44 @@
+{% extends 'backend/baseend.html.twig' %}
+
+{% block title %}Modifier rendez-vous{% endblock %}
+
+{% block body %}
+    <h1 class="h4 mb-4">Modifier rendez-vous #{{ rendezVous.id }}</h1>
+
+    <div class="card">
+        <div class="card-body">
+            {{ form_start(form, {attr: {class: 'row g-3'}}) }}
+                <div class="col-12">
+                    {{ form_errors(form) }}
+                </div>
+                <div class="col-12">
+                    {{ form_row(form.titre) }}
+                </div>
+                <div class="col-12">
+                    {{ form_row(form.description) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.dateRdv) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.heureRdv) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.statut) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.typeRendezVous) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.patient) }}
+                </div>
+                <div class="col-md-6">
+                    {{ form_row(form.medecin) }}
+                </div>
+                <div class="col-12">
+                    <button class="btn btn-primary" type="submit">Mettre a jour</button>
+                </div>
+            {{ form_end(form) }}
+        </div>
+    </div>
+{% endblock %}

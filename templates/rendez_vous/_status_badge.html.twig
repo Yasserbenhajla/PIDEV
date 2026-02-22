@@ -1,0 +1,7 @@
+{% set badgeClass = {
+    'EN_COURS': 'bg-label-warning',
+    'ACCEPTE': 'bg-label-success',
+    'REFUSE': 'bg-label-danger'
+}[statut]|default('bg-label-secondary') %}
+
+<span class="badge {{ badgeClass }}">{{ statut }}</span>

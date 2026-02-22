@@ -1,0 +1,26 @@
+{% extends 'frontend/base_frontend.html.twig' %}
+
+{% block title %}Modifier rendez-vous{% endblock %}
+
+{% block body %}
+    <section class="section py-5">
+        <div class="container">
+            <h1 class="h4 mb-4">Modifier rendez-vous #{{ rendezVous.id }}</h1>
+
+            <div class="card">
+                <div class="card-body">
+                    {{ form_start(form) }}
+                        {{ form_errors(form) }}
+                        {{ form_row(form.titre) }}
+                        {{ form_row(form.description) }}
+                        {{ form_row(form.dateRdv) }}
+                        {{ form_row(form.heureRdv) }}
+                        {{ form_row(form.typeRendezVous) }}
+                        {{ form_row(form.medecin) }}
+                        <button class="btn btn-primary" type="submit">Mettre a jour</button>
+                    {{ form_end(form) }}
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
